@@ -59,9 +59,13 @@ flowchart LR
 
 ## Screenshots
 
-> _Add screenshots here — e.g. the public programme page and the admin dashboard._
->
-> `![Admin dashboard](docs/admin.png)`
+**Public programme page** — server-rendered from the database, editable by faculty:
+
+![Programme overview](docs/overview.png)
+
+**Semester page** — course structure, evaluation components, and learning pathway:
+
+![Semester page](docs/semester.png)
 
 ## My role
 
